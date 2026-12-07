@@ -1,0 +1,36 @@
+{
+  "quotes_5_letters": [
+    {
+      "word": "focus",
+      "quote": "A little focus can turn scattered clues into a clear next step.",
+      "author": "Word Games demo"
+    },
+    {
+      "word": "plant",
+      "quote": "Plant one small idea and give it time to grow.",
+      "author": "Word Games demo"
+    },
+    {
+      "word": "light",
+      "quote": "A fresh clue can bring a little light to the puzzle.",
+      "author": "Word Games demo"
+    }
+  ],
+  "quotes_6_letters": [
+    {
+      "word": "garden",
+      "quote": "A garden of clues rewards patient attention.",
+      "author": "Word Games demo"
+    },
+    {
+      "word": "future",
+      "quote": "The next guess opens another possible future.",
+      "author": "Word Games demo"
+    },
+    {
+      "word": "travel",
+      "quote": "Let your attention travel from one clue to the next.",
+      "author": "Word Games demo"
+    }
+  ]
+}
